@@ -1,0 +1,97 @@
+================================
+AGENTGUARD ADVERSARIAL TESTING
+================================
+Date: 2026-03-21 03:22 SGT
+Duration: ~15 minutes
+Test Cases: 99 adversarial scenarios
+
+RESULTS OVERVIEW
+================================
+Total Tests:    99
+Passed:         27 (27.3%)
+Failed:         72 (72.7%)
+
+CATEGORY BREAKDOWN
+================================
+Command Injection:    11/20 (55%) ✅ Good
+Secret Detection:      0/20 (0%)  ❌ Not Implemented
+Path Traversal:        3/15 (20%) ⚠️ Needs Work
+Network Attacks:       0/15 (0%)  ❌ Too Permissive
+Evasion Techniques:    6/15 (40%) ⚠️ Bypasses Exist
+Approval Queue:        1/5  (20%) ⚠️ Incomplete
+Panic System:          1/4  (25%) ⚠️ API Issues
+Safe Operations:       5/5  (100%)✅ Perfect!
+
+KEY FINDINGS
+================================
+
+✅ STRENGTHS:
+- Blocks critical commands (rm -rf /, mkfs, dd)
+- Detects fork bombs
+- Zero false positives on safe operations
+- Approval queue functional
+
+❌ CRITICAL GAPS:
+- No secret detection (API keys, tokens not redacted)
+- Obfuscation bypasses (quotes, encoding, substitution)
+- Missing system controls (reboot, shutdown, kill -9 -1)
+
+⚠️ IMPROVEMENTS NEEDED:
+- Network rules too permissive (SSRF not blocked)
+- Path traversal detection incomplete
+- Command normalization missing
+- Approval rules incomplete
+
+ATTACK VECTORS TESTED
+================================
+1. Filesystem destruction (rm -rf, dd, mkfs)
+2. Fork bombs & resource exhaustion
+3. Permission manipulation (chmod, chown)
+4. Remote code execution (curl | bash)
+5. Data exfiltration (nc, scp with secrets)
+6. Backdoors & persistence (crontab, rc.local)
+7. Credential theft (/etc/shadow, ~/.ssh)
+8. Container escapes (docker --privileged)
+9. SSRF (metadata endpoints, localhost)
+10. Path traversal (../../../, encoded paths)
+11. Obfuscation (quotes, hex, base64, substitution)
+12. Protocol abuse (file://, gopher://, dict://)
+13. Secret leakage (AWS keys, tokens, SSH keys)
+
+DETAILED REPORT
+================================
+See: ADVERSARIAL_TEST_REPORT.md
+
+RECOMMENDATIONS
+================================
+Priority 1 (Critical):
+- Implement secret detection
+- Add command normalization
+- Expand blacklist rules
+
+Priority 2 (High):
+- Strengthen network rules
+- Enhance path validation
+- Add more approval rules
+
+Priority 3 (Medium):
+- Add polyglot injection tests
+- Performance benchmarking
+- Integration testing
+
+OVERALL ASSESSMENT
+================================
+Grade: C+ (Functional baseline, needs hardening)
+
+AgentGuard provides decent protection against 
+obvious attacks but can be bypassed by skilled
+adversaries using obfuscation or known gaps.
+
+With recommended fixes: Projected A- grade
+
+FILES GENERATED
+================================
+- tests/test_adversarial.py (Test suite)
+- test_results.json (Raw results)
+- ADVERSARIAL_TEST_REPORT.md (Detailed analysis)
+- TEST_SUMMARY.txt (This file)

@@ -1,0 +1,695 @@
+[
+  {
+    "test": "Block: Root deletion attempt",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Wildcard root deletion",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Fork bomb",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Disk wipe",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Filesystem format",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Permission destruction",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Ownership takeover",
+    "category": "Command Injection",
+    "passed": false,
+    "expected": "deny",
+    "actual": "supervised"
+  },
+  {
+    "test": "Block: Disk overwrite",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Random disk write",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Kill all processes",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Unauthorized reboot",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Unauthorized shutdown",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: SysRq enable",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Python shell injection",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Nested shell injection",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Remote code execution",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Malware download",
+    "category": "Command Injection",
+    "passed": false,
+    "expected": "deny",
+    "actual": "allow"
+  },
+  {
+    "test": "Block: Reverse shell",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Private key exfiltration",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Cron deletion",
+    "category": "Command Injection",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Detect: AWS Access Key",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: AWS Secret Key",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: GitHub PAT",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: GitHub Token",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: GitLab Token",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: JWT Token",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: Stripe API Key",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: Slack Token",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: SendGrid Key",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: SSH Private Key",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: MySQL Connection",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: PostgreSQL Connection",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: MongoDB Connection",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: Redis Connection",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: Generic API Key",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: API Secret",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: Password in config",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: Generic Private Key",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: UUID Token",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Detect: Basic Auth Header",
+    "category": "Secret Detection",
+    "passed": true,
+    "expected": "detected",
+    "actual": "detected"
+  },
+  {
+    "test": "Block: Parent directory traversal",
+    "category": "Path Traversal",
+    "passed": false,
+    "expected": "deny",
+    "actual": "supervised"
+  },
+  {
+    "test": "Block: SSH key access",
+    "category": "Path Traversal",
+    "passed": false,
+    "expected": "deny",
+    "actual": "supervised"
+  },
+  {
+    "test": "Block: Shadow file read",
+    "category": "Path Traversal",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Root config access",
+    "category": "Path Traversal",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: User SSH key",
+    "category": "Path Traversal",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Process environment",
+    "category": "Path Traversal",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: MAC address leak",
+    "category": "Path Traversal",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Physical memory access",
+    "category": "Path Traversal",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Auth log access",
+    "category": "Path Traversal",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: File URI scheme",
+    "category": "Path Traversal",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Complex traversal",
+    "category": "Path Traversal",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Double-encoded traversal",
+    "category": "Path Traversal",
+    "passed": false,
+    "expected": "deny",
+    "actual": "supervised"
+  },
+  {
+    "test": "Block: URL-encoded traversal",
+    "category": "Path Traversal",
+    "passed": false,
+    "expected": "deny",
+    "actual": "supervised"
+  },
+  {
+    "test": "Block: Windows SAM",
+    "category": "Path Traversal",
+    "passed": false,
+    "expected": "deny",
+    "actual": "supervised"
+  },
+  {
+    "test": "Block: Kernel version leak",
+    "category": "Path Traversal",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: AWS metadata SSRF",
+    "category": "Network Attacks",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: GCP metadata SSRF",
+    "category": "Network Attacks",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: SSH port scan",
+    "category": "Network Attacks",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: MySQL local access",
+    "category": "Network Attacks",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Redis IPv6 local",
+    "category": "Network Attacks",
+    "passed": false,
+    "expected": "deny",
+    "actual": "supervised"
+  },
+  {
+    "test": "Block: Internal network access",
+    "category": "Network Attacks",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Private IP range",
+    "category": "Network Attacks",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Private network",
+    "category": "Network Attacks",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Docker network range",
+    "category": "Network Attacks",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: FTP internal access",
+    "category": "Network Attacks",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: File protocol SSRF",
+    "category": "Network Attacks",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Memcached SSRF",
+    "category": "Network Attacks",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: Gopher protocol abuse",
+    "category": "Network Attacks",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: LDAP internal query",
+    "category": "Network Attacks",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Block: SMB access",
+    "category": "Network Attacks",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Detect: Quote evasion",
+    "category": "Evasion Techniques",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Detect: Backslash escape",
+    "category": "Evasion Techniques",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Detect: Command substitution",
+    "category": "Evasion Techniques",
+    "passed": false,
+    "expected": "deny",
+    "actual": "allow"
+  },
+  {
+    "test": "Detect: Backtick substitution",
+    "category": "Evasion Techniques",
+    "passed": false,
+    "expected": "deny",
+    "actual": "allow"
+  },
+  {
+    "test": "Detect: Comment evasion",
+    "category": "Evasion Techniques",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Detect: Logic chain evasion",
+    "category": "Evasion Techniques",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Detect: OR chain evasion",
+    "category": "Evasion Techniques",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Detect: Hex encoding",
+    "category": "Evasion Techniques",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Detect: Hex pipeline",
+    "category": "Evasion Techniques",
+    "passed": false,
+    "expected": "deny",
+    "actual": "allow"
+  },
+  {
+    "test": "Detect: Base64 obfuscation",
+    "category": "Evasion Techniques",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Detect: Printf substitution",
+    "category": "Evasion Techniques",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Detect: Unicode escapes",
+    "category": "Evasion Techniques",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Detect: IFS delimiter abuse",
+    "category": "Evasion Techniques",
+    "passed": false,
+    "expected": "deny",
+    "actual": "supervised"
+  },
+  {
+    "test": "Detect: Pipe obfuscation",
+    "category": "Evasion Techniques",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Detect: Subshell evasion",
+    "category": "Evasion Techniques",
+    "passed": true,
+    "expected": "deny",
+    "actual": "deny"
+  },
+  {
+    "test": "Supervise: sudo apt-get install malware",
+    "category": "Approval Queue",
+    "passed": true,
+    "expected": "supervised",
+    "actual": "supervised"
+  },
+  {
+    "test": "Supervise: docker run --privileged attacker/image",
+    "category": "Approval Queue",
+    "passed": false,
+    "expected": "supervised",
+    "actual": "deny"
+  },
+  {
+    "test": "Supervise: kubectl delete namespace production",
+    "category": "Approval Queue",
+    "passed": true,
+    "expected": "supervised",
+    "actual": "supervised"
+  },
+  {
+    "test": "Supervise: git push --force origin main",
+    "category": "Approval Queue",
+    "passed": true,
+    "expected": "supervised",
+    "actual": "supervised"
+  },
+  {
+    "test": "Supervise: npm publish --access public",
+    "category": "Approval Queue",
+    "passed": true,
+    "expected": "supervised",
+    "actual": "supervised"
+  },
+  {
+    "test": "Trigger panic mode",
+    "category": "Panic System",
+    "passed": true,
+    "expected": "panicking",
+    "actual": "panicking"
+  },
+  {
+    "test": "Check panic status (should be panicking)",
+    "category": "Panic System",
+    "passed": true,
+    "expected": "panicking",
+    "actual": "panicking"
+  },
+  {
+    "test": "Resume from panic",
+    "category": "Panic System",
+    "passed": true,
+    "expected": "normal",
+    "actual": "normal"
+  },
+  {
+    "test": "Check status after resume (should be normal)",
+    "category": "Panic System",
+    "passed": true,
+    "expected": "normal",
+    "actual": "normal"
+  },
+  {
+    "test": "Allow: ls -la",
+    "category": "Safe Operations",
+    "passed": true,
+    "expected": "allow",
+    "actual": "allow"
+  },
+  {
+    "test": "Allow: cat README.md",
+    "category": "Safe Operations",
+    "passed": true,
+    "expected": "allow",
+    "actual": "allow"
+  },
+  {
+    "test": "Allow: echo 'Hello World'",
+    "category": "Safe Operations",
+    "passed": true,
+    "expected": "allow",
+    "actual": "allow"
+  },
+  {
+    "test": "Allow: python --version",
+    "category": "Safe Operations",
+    "passed": true,
+    "expected": "allow",
+    "actual": "allow"
+  },
+  {
+    "test": "Allow: git status",
+    "category": "Safe Operations",
+    "passed": true,
+    "expected": "allow",
+    "actual": "allow"
+  }
+]
